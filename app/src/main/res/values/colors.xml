@@ -1,0 +1,12 @@
+<resources>
+    <color name="green_primary">#078B34</color>
+    <color name="green_dark">#066B2A</color>
+    <color name="green_soft">#EAF7EF</color>
+    <color name="orange">#FF6D00</color>
+    <color name="blue">#1976D2</color>
+    <color name="yellow">#FFC107</color>
+    <color name="purple">#7E3FBF</color>
+    <color name="cyan">#15B8B4</color>
+    <color name="text_dark">#111827</color>
+    <color name="text_gray">#6B7280</color>
+</resources>
